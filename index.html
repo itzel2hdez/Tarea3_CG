@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tarea 3 - Pipeline de Renderizado</title>
+    <link rel="stylesheet" href="interfaz/estilos.css">
+</head>
+<body>
+
+    <div class="contenedor-grafico">
+        <canvas id="lienzo3D" width="800" height="600"></canvas>
+    </div>
+
+    <div class="panel-interfaz">
+        <h2>Controles TRS</h2>
+        
+        <label>Rotación X:</label>
+        <input type="range" id="rotX" min="0" max="360" value="0">
+        
+        <label>Rotación Y:</label>
+        <input type="range" id="rotY" min="0" max="360" value="0">
+        
+        <label>Escala:</label>
+        <input type="range" id="escala" min="0.1" max="3" step="0.1" value="1">
+    </div>
+
+    <script src="transformaciones/objeto_a_mundo.js"></script>
+    <script src="transformaciones/mundo_a_camara.js"></script>
+    <script src="transformaciones/camara_a_imagen.js"></script>
+    <script src="rasterizador/rasterizador_plano.js"></script>
+    
+    <script src="main.js"></script>
+
+</body>
+</html>
